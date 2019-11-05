@@ -3,7 +3,7 @@
 
 Name:           perl-Sub-Install
 Version:        0.928
-Release:        14%{?dist}
+Release:        15%{?dist}
 Summary:        Install subroutines into packages easily
 License:        GPL+ or Artistic
 Group:          Development/Libraries
@@ -58,6 +58,9 @@ make test
 %{_mandir}/man3/Sub::Install.3pm*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 0.928-15
+- Rebuild with enable hardening (bug #1636329)
+
 * Fri Feb 09 2018 Fedora Release Engineering <releng@fedoraproject.org> - 0.928-14
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_28_Mass_Rebuild
 
